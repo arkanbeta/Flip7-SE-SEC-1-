@@ -1,7 +1,8 @@
-import { createBrowserRouter, RouterProvider } from 'react-router-dom';
-import { MotionConfig } from 'motion/react';
-import { AuthProvider } from './AuthProvider.jsx';
-import { routes } from './router.jsx';
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import { MotionConfig } from "motion/react";
+import { AuthProvider } from "./AuthProvider.jsx";
+import { routes } from "./router.jsx";
+import { ThemeProvider } from "./ThemeProvider.jsx";
 
 const router = createBrowserRouter(routes);
 
@@ -9,9 +10,11 @@ const router = createBrowserRouter(routes);
 export default function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <AuthProvider>
-        <RouterProvider router={router} />
-      </AuthProvider>
+      <ThemeProvider>
+        <AuthProvider>
+          <RouterProvider router={router} />
+        </AuthProvider>
+      </ThemeProvider>
     </MotionConfig>
   );
 }
