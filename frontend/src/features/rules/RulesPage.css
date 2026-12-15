@@ -19,3 +19,5 @@
 .rules-mode { margin: 0 0 var(--space-4); font-weight: 700; color: var(--color-secondary-text); }
 .rules-cards { display: flex; flex-wrap: wrap; gap: var(--space-4); margin: var(--space-4) 0 0; padding: 0; list-style: none; }
 .rules-cards li { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); width: 5.5rem; text-align: center; font-size: var(--text-sm); color: var(--color-text-secondary); }
+
+h1, h2, h3, .rules-content { color: var(--teal-900); }   /* or --ink, #1f2a28, etc. for dark theme */

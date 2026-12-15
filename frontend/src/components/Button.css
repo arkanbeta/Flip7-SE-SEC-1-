@@ -42,6 +42,24 @@
   border-color: var(--color-field-border);
   box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.7), 0 2px 0 color-mix(in srgb, var(--tan-500) 55%, transparent), 0 6px 12px -8px rgb(70 50 25 / 0.45);
 }
+:root[data-theme="dark"] .btn--secondary {
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--color-surface) 88%, white),
+    var(--color-surface)
+  );
+  color: var(--color-text);
+  border-color: var(--color-field-border);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.08),
+    0 2px 0 rgb(0 0 0 / 0.45),
+    0 6px 12px -8px rgb(0 0 0 / 0.6);
+}
+
+:root[data-theme="dark"] .btn--secondary:hover:not(:disabled) {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
 .btn--secondary:hover:not(:disabled) {
   border-color: var(--color-primary);
   color: var(--teal-800);
