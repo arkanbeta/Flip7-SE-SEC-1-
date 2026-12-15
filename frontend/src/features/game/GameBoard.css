@@ -769,3 +769,4 @@
 @media (max-width: 540px) {
   .rematch .btn { flex: 1 1 100%; white-space: normal; text-align: center; }
 }
+h1, h2, h3, table { color: var(--teal-900); }   /* or --ink, #1f2a28, etc. for dark theme */
