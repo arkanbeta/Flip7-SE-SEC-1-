@@ -1,4 +1,4 @@
-/* Design tokens. Every colour, size, radius, shadow and timing in the app comes from
+/* Design tokens. Every color, size, radius, shadow and timing in the app comes from
    here, so the whole look can be changed in one file.
 
    Art direction (redesign): a warm, slightly vintage card table. Textured cream paper for
@@ -72,7 +72,7 @@
     var(--cream-100)
   );
 
-  /* ---- Text-safe versions of the status colours (4.5:1 on cream and on the tints) ---- */
+  /* ---- Text-safe versions of the status colors (4.5:1 on cream and on the tints) ---- */
   --color-success-text: color-mix(in srgb, var(--color-success) 72%, black);
   --color-secondary-text: color-mix(in srgb, var(--color-secondary) 62%, black);
   --color-error-text: color-mix(in srgb, var(--color-error) 78%, black);
