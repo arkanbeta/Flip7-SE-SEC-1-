@@ -1,6 +1,6 @@
 import { createContext, useContext, useEffect, useMemo, useState } from 'react';
 
-const ThemeContext = createContext(null);
+const ThemeContext = createContext({ theme: 'light', toggleTheme: () => {} });
 const STORAGE_KEY = 'flip7-theme';
 
 export function ThemeProvider({ children }) {
