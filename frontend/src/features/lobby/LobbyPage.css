@@ -154,7 +154,7 @@
   color: var(--color-on-primary);
 }
 .lobby-action--primary .lobby-action__text {
-  color: rgb(255 255 255 / 0.85);
+  color: var(--color-on-primary);
 }
 
 .lobby__resume {

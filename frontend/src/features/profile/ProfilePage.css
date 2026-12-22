@@ -55,6 +55,3 @@
 .edit-profile .modal__actions { margin-top: var(--space-2); }
 .edit-profile__email { margin: 0; font-size: var(--text-sm); color: var(--color-text-secondary); overflow-wrap: anywhere; }
 .edit-profile__email strong { color: var(--color-text); }
-
-
-h1, h2, h3 { color: var(--teal-900); }   /* or --ink, #1f2a28, etc. */

@@ -95,3 +95,28 @@ img {
 html:has(.game) {
   overscroll-behavior-y: none;
 }
+
+/* ---- Dark theme: surfaces that are painted with cream paper in the light theme ----
+   Text colors come from the --color-* tokens, so a surface must be dark when the tokens are.
+   Fix a surface here; do not set colors on bare h1/p/span, because page styles apply to every page. */
+:root[data-theme="dark"] :is(.surface, .room__code, .room__player:not(.room__player--empty), .room__prompt, .room__notice) {
+  background: var(--color-surface);
+}
+:root[data-theme="dark"] :is(.room__top h1, .room__code-value, .room__prompt h2) {
+  color: var(--color-text);
+}
+/* The panels on the felt table stay cream, like the cards, so their text goes back to ink. */
+:root[data-theme="dark"] .panel:not(.panel--wait) {
+  --color-surface: var(--cream-100);
+  --color-primary: var(--teal-700);
+  --color-text: var(--ink-900);
+  --color-text-secondary: var(--ink-600);
+  --color-border: #dacba8;
+  --color-field-border: #8a7a5c;
+  --color-on-primary: var(--cream-50);
+  color: var(--color-text);
+}
+/* These sit on the deep teal or red gradients in both themes, so their text stays cream. */
+:root[data-theme="dark"] :is(.btn--primary, .room__badge:not(.room__badge--bot)) {
+  color: var(--cream-50);
+}

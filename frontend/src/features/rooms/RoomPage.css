@@ -117,5 +117,3 @@
 }@media (max-width: 540px) {
   .room__fill .btn { flex: 1 1 100%; }
 }
-
-h1, h2, h3, span, p{ color: var(--teal-900); }   /* or --ink, #1f2a28, etc. */
